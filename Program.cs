@@ -1,11 +1,7 @@
 var builder = WebApplication.CreateBuilder(args);
 var app = builder.Build();
 
-app.MapGet("/", async context =>
-{
-    context.Response.ContentType = "text/html; charset=utf-8";
-    await context.Response.SendFileAsync("index.html");
-});
+app.MapGet("/", () => "Hello from Azure Web App running on .NET 9!");
 
 app.Run();
 
