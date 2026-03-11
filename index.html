@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Hello Lemons</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <style>
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+
+      html,
+      body {
+        height: 100%;
+      }
+
+      body {
+        font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+          sans-serif;
+        color: #123026;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        background: #fef9e7 url("bg-lemons-pastel-pattern.jpeg") center/cover no-repeat fixed;
+      }
+
+      .overlay {
+        background: rgba(255, 255, 255, 0.8);
+        padding: 2.5rem 3rem;
+        border-radius: 1.25rem;
+        box-shadow: 0 20px 45px rgba(0, 0, 0, 0.18);
+        max-width: 520px;
+        backdrop-filter: blur(6px);
+      }
+
+      h1 {
+        font-size: clamp(2rem, 3vw + 1rem, 2.8rem);
+        margin-bottom: 0.75rem;
+      }
+
+      p {
+        font-size: 1.05rem;
+        opacity: 0.8;
+      }
+    </style>
+  </head>
+  <body>
+    <main class="overlay">
+      <h1>Hello from your lemon page!</h1>
+      <p>Replace <code>image-here.jpeg</code> with your lemons background.</p>
+    </main>
+  </body>
+</html>
+
