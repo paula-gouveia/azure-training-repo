@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("HelloWorldWebApp")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+04e5371a111fca09453b297b63fb804df5b84d29")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+460d88b86e7465ece94014439f6dad82b9ba218e")]
 [assembly: System.Reflection.AssemblyProductAttribute("HelloWorldWebApp")]
 [assembly: System.Reflection.AssemblyTitleAttribute("HelloWorldWebApp")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
